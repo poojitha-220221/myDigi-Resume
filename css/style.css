@@ -1,0 +1,54 @@
+/* Smooth scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Full-page gradient */
+body {
+    background: linear-gradient(to bottom right, #4e54c8, #8f94fb);
+    font-family: "Poppins", sans-serif;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+/* Glass-style section */
+section {
+    padding: 60px 20px;
+    margin: 40px auto;
+    width: 90%;
+    max-width: 1100px;
+    background: rgba(255, 255, 255, 0.12);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Navbar */
+.navbar {
+    background: rgba(0,0,0,0.4) !important;
+    backdrop-filter: blur(10px);
+}
+
+/* Cards */
+.card {
+    background: rgba(255,255,255,0.15);
+    border: none;
+    color: white;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* Carousel images */
+.carousel img {
+    border-radius: 15px;
+}
+
+/* Footer */
+footer {
+    background: rgba(0,0,0,0.45);
+    border-radius: 10px;
+}

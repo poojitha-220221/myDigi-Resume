@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poojitha – Digital Resume</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ========================= NAVBAR ========================= -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="#">
+            <i class="bi bi-person-fill"></i> Poojitha
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navBar">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navBar">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Sections</a>
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#gallery">Gallery</a></li>
+                        <li><a class="dropdown-item" href="#contact">Contact</a></li>
+                        <li><a class="dropdown-item" href="#faq">FAQ</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- ========================= HERO SECTION ========================= -->
+<section id="home" class="text-center p-5">
+    <div class="container">
+        <img src="images/profile.jpg" class="rounded-circle img-fluid mb-3" width="160">
+        <h1 class="fw-bold">Hello, I'm Poojitha 👋</h1>
+        <p class="lead d-none d-md-block">Web Developer | Designer | Student</p>
+
+        <button class="btn btn-light btn-lg" id="openIntro">
+            <i class="bi bi-eye"></i> Quick Intro
+        </button>
+    </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal fade" id="introModal">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header"><h5>Welcome!</h5></div>
+            <div class="modal-body">Here is my Digital Resume created using Bootstrap.</div>
+            <div class="modal-footer">
+                <button class="btn btn-danger" data-bs-dismiss="modal">Close</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ========================= ABOUT ========================= -->
+<section id="about" class="container p-5">
+    <h2 class="text-center mb-4">About Me</h2>
+
+    <div class="row">
+        <div class="col-md-6 order-md-2">
+            <p class="lead">
+                I am a passionate developer learning modern web technologies and building interactive websites.
+            </p>
+        </div>
+
+        <!-- OFFSET + NESTED GRID -->
+        <div class="col-md-4 offset-md-1 order-md-1">
+            <div class="row">
+                <div class="col-12">
+                    <ul class="list-group shadow">
+                        <li class="list-group-item">Name: Poojitha</li>
+                        <li class="list-group-item">Role: Student / Developer</li>
+                        <li class="list-group-item">Location: India</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========================= SKILLS ========================= -->
+<section id="skills" class="container p-5">
+    <h2 class="text-center mb-4">Skills</h2>
+
+    <!-- ALERT MESSAGE -->
+    <div class="alert alert-success text-center">
+        <i class="bi bi-check-circle"></i> Profile Updated Successfully!
+    </div>
+
+    <span class="badge bg-primary">HTML</span>
+    <span class="badge bg-success">CSS</span>
+    <span class="badge bg-warning">JavaScript</span>
+    <span class="badge bg-info">Bootstrap</span>
+
+    <div class="mt-4">
+        <label>HTML</label>
+        <div class="progress mb-3">
+            <div class="progress-bar" style="width: 90%;">90%</div>
+        </div>
+
+        <label>CSS</label>
+        <div class="progress mb-3">
+            <div class="progress-bar bg-success" style="width: 80%;">80%</div>
+        </div>
+
+        <label>Bootstrap</label>
+        <div class="progress mb-3">
+            <div class="progress-bar bg-info" style="width: 75%;">75%</div>
+        </div>
+    </div>
+</section>
+
+<!-- ========================= PROJECTS ========================= -->
+<section id="projects" class="container p-5">
+    <h2 class="text-center mb-4">Projects</h2>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="card shadow">
+                <img src="images/p1.jpg" class="card-img-top img-fluid">
+                <div class="card-body">
+                    <h5>Project 1</h5>
+                    <p>A simple website built using HTML & CSS.</p>
+                    <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#projectModal">View</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECT MODAL -->
+<div class="modal fade" id="projectModal">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header"><h5>Project Details</h5></div>
+            <div class="modal-body">This is a sample project description.</div>
+            <div class="modal-footer"><button class="btn btn-danger" data-bs-dismiss="modal">Close</button></div>
+        </div>
+    </div>
+</div>
+
+<!-- ========================= GALLERY (CAROUSEL) ========================= -->
+<section id="gallery" class="container p-5">
+    <h2 class="text-center mb-4">Gallery</h2>
+
+    <div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="images/g1.jpg" class="d-block w-100 img-fluid">
+            </div>
+            <div class="carousel-item">
+                <img src="images/g2.jpg" class="d-block w-100 img-fluid">
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" data-bs-target="#myCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+
+        <button class="carousel-control-next" data-bs-target="#myCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+</section>
+
+<!-- ========================= FAQ (ACCORDION) ========================= -->
+<section id="faq" class="container p-5">
+    <h2 class="text-center mb-4">FAQ</h2>
+
+    <div class="accordion" id="faqAccordion">
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+                <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                    What tools do you use?
+                </button>
+            </h2>
+            <div id="faq1" class="accordion-collapse collapse show">
+                <div class="accordion-body">
+                    I use HTML, CSS, JS, Bootstrap and jQuery.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ========================= CONTACT FORM ========================= -->
+<section id="contact" class="container p-5">
+    <h2 class="text-center mb-4">Contact Me</h2>
+
+    <form>
+
+        <!-- Text -->
+        <input type="text" class="form-control mb-3 is-valid" placeholder="Your Name">
+
+        <!-- Email -->
+        <input type="email" class="form-control mb-3 is-invalid" placeholder="Email">
+
+        <!-- Password -->
+        <input type="password" class="form-control mb-3" placeholder="Password">
+
+        <!-- Select Dropdown -->
+        <select class="form-select mb-3">
+            <option selected>Select Your Query</option>
+            <option>Project Work</option>
+            <option>Collaboration</option>
+            <option>Other</option>
+        </select>
+
+        <!-- Radio Buttons -->
+        <label class="form-label mt-3">Gender:</label>
+        <div class="form-check">
+            <input type="radio" class="form-check-input" name="gender" checked>
+            <label class="form-check-label">Female</label>
+        </div>
+        <div class="form-check mb-3">
+            <input type="radio" class="form-check-input" name="gender">
+            <label class="form-check-label">Male</label>
+        </div>
+
+        <!-- Checkboxes -->
+        <label class="form-label">Interests:</label>
+        <div class="form-check">
+            <input type="checkbox" class="form-check-input">
+            <label class="form-check-label">Web Development</label>
+        </div>
+        <div class="form-check mb-3">
+            <input type="checkbox" class="form-check-input">
+            <label class="form-check-label">Design</label>
+        </div>
+
+        <!-- Input Group -->
+        <div class="input-group mb-3">
+            <span class="input-group-text">@</span>
+            <input type="text" class="form-control" placeholder="Username">
+        </div>
+
+        <textarea class="form-control mb-3" placeholder="Message"></textarea>
+
+        <button class="btn btn-success"><i class="bi bi-send"></i> Send</button>
+    </form>
+</section>
+
+<!-- ========================= FOOTER ========================= -->
+<footer class="bg-dark text-white text-center p-3">
+    © 2026 Poojitha – Digital Resume  
+    <br>
+    <i class="bi bi-facebook mx-2"></i>
+    <i class="bi bi-instagram mx-2"></i>
+    <i class="bi bi-linkedin mx-2"></i>
+</footer>
+
+<!-- JS -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+
+</body>
+</html>
