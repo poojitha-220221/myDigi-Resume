@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 2 – Website Exploration</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <!-- AOS Animation Library -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+
+  <style>
+      html {
+        scroll-behavior: smooth;
+      }
+      body {
+          background: #fdf6ff;
+          font-family: "Poppins", sans-serif;
+      }
+      .title {
+          font-weight: 700;
+          color: #7a00b3;
+      }
+      .card-custom {
+          border-radius: 20px;
+          transition: transform 0.3s;
+          background: #ffffff;
+          box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+      }
+      .card-custom:hover {
+          transform: translateY(-8px);
+      }
+      .icon-box {
+          font-size: 40px;
+          color: #c400ff;
+      }
+      .navbar-custom {
+        background: #ffe7ff;
+        box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+      }
+      .nav-link {
+        color: #7a008e !important;
+        font-weight: 600;
+      }
+      .nav-link:hover {
+        color: #d600ff !important;
+      }
+    
+  /* Page Background */
+body {
+    background: linear-gradient(135deg, #f9d5ff, #dff6ff, #ffe4ec);
+    background-attachment: fixed;
+    font-family: "Poppins", sans-serif;
+}
+
+/* Card (Box) Background */
+.card-custom {
+    border-radius: 20px;
+    transition: transform 0.3s;
+    background: rgba(255, 255, 255, 0.75);
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+.card-custom:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 12px 25px rgba(199, 0, 255, 0.2);
+}
+
+/* ✨ Highlight Clickable Links */
+.link-highlight {
+    font-weight: 600;
+    color: #7a00b3;
+    text-decoration: underline;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.link-highlight:hover {
+    color: #d600ff;
+    text-shadow: 0px 0px 8px rgba(220, 0, 255, 0.5);
+}
+
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-custom fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-purple" href="#">✨Web Explore</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <i class="bi bi-list"></i>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#w1">Website 1</a></li>
+        <li class="nav-item"><a class="nav-link" href="#w2">Website 2</a></li>
+        <li class="nav-item"><a class="nav-link" href="#w3">Website 3</a></li>
+        <li class="nav-item"><a class="nav-link" href="#w4">Website 4</a></li>
+        <li class="nav-item"><a class="nav-link" href="#w5">Website 5</a></li>
+        <li class="nav-item"><a class="nav-link" href="#w6">Website 6</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- CONTENT -->
+<div class="container py-5" id="home" style="margin-top: 90px;">
+
+    <h1 class="text-center mb-4 title" data-aos="fade-up">
+Website Exploration 
+    </h1>
+
+    <p class="text-center mb-5" data-aos="fade-up">
+        Below are 6 unique websites explored with Bootstrap features, components, and class names.
+    </p>
+
+    <div class="row g-4">
+
+        <!-- WEBSITE 1 -->
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" id="w1">
+            <div class="card card-custom p-4">
+                <div class="icon-box text-center mb-3">
+                    <i class="bi bi-stars"></i>
+                </div>
+                <h5 class="text-center title">1. Awwwards</h5>
+                <p><b>URL:</b> 
+                    <a href="https://www.awwwards.com" target="_blank" class="link-highlight">
+                        https://www.awwwards.com
+                    </a>
+                </p>
+                <ul>
+                    <li>Grid-based layout</li>
+                    <li>Responsive cards</li>
+                    <li>Navbar with collapse</li>
+                </ul>
+                <p><b>Class Names:</b> <code>container, row, col-md-6</code></p>
+            </div>
+        </div>
+
+        <!-- WEBSITE 2 -->
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" id="w2">
+            <div class="card card-custom p-4">
+                <div class="icon-box text-center mb-3">
+                    <i class="bi bi-flower3"></i>
+                </div>
+                <h5 class="text-center title">2. Dribbble</h5>
+                <p><b>URL:</b> 
+                    <a href="https://dribbble.com" target="_blank" class="link-highlight">
+                        https://dribbble.com
+                    </a>
+                </p>
+                <ul>
+                    <li>Grid gallery layout</li>
+                    <li>Cards for previews</li>
+                </ul>
+                <p><b>Class Names:</b> <code>col-lg-3, card-body</code></p>
+            </div>
+        </div>
+
+        <!-- WEBSITE 3 -->
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" id="w3">
+            <div class="card card-custom p-4">
+                <div class="icon-box text-center mb-3">
+                    <i class="bi bi-magic"></i>
+                </div>
+                <h5 class="text-center title">3. Codrops</h5>
+                <p><b>URL:</b> 
+                    <a href="https://tympanus.net" target="_blank" class="link-highlight">
+                        https://tympanus.net
+                    </a>
+                </p>
+                <ul>
+                    <li>Grid layout</li>
+                    <li>Responsive UI</li>
+                </ul>
+                <p><b>Class Names:</b> <code>container-lg, row-cols-md-3</code></p>
+            </div>
+        </div>
+
+        <!-- WEBSITE 4 -->
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" id="w4">
+            <div class="card card-custom p-4">
+                <div class="icon-box text-center mb-3">
+                    <i class="bi bi-balloon-heart"></i>
+                </div>
+                <h5 class="text-center title">4. Uiverse.io</h5>
+                <p><b>URL:</b> 
+                    <a href="https://uiverse.io" target="_blank" class="link-highlight">
+                        https://uiverse.io
+                    </a>
+                </p>
+                <ul>
+                    <li>Flex-based layouts</li>
+                    <li>Gradient components</li>
+                </ul>
+                <p><b>Class Names:</b> <code>d-flex, justify-content-center</code></p>
+            </div>
+        </div>
+
+        <!-- WEBSITE 5 -->
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" id="w5">
+            <div class="card card-custom p-4">
+                <div class="icon-box text-center mb-3">
+                    <i class="bi bi-gem"></i>
+                </div>
+                <h5 class="text-center title">5. Collect UI</h5>
+                <p><b>URL:</b> 
+                    <a href="https://collectui.com" target="_blank" class="link-highlight">
+                        https://collectui.com
+                    </a>
+                </p>
+                <ul>
+                    <li>Grid structure</li>
+                    <li>Cards for UI listings</li>
+                </ul>
+                <p><b>Class Names:</b> <code>row-cols-2, img-fluid</code></p>
+            </div>
+        </div>
+
+        <!-- WEBSITE 6 -->
+        <div class="col-md-6 col-lg-4" data-aos="zoom-in" id="w6">
+            <div class="card card-custom p-4">
+                <div class="icon-box text-center mb-3">
+                    <i class="bi bi-keyboard"></i>
+                </div>
+                <h5 class="text-center title">6. Hacker Typer</h5>
+                <p><b>URL:</b> 
+                    <a href="https://hackertyper.net" target="_blank" class="link-highlight">
+                        https://hackertyper.net
+                    </a>
+                </p>
+                <ul>
+                    <li>Keyboard interaction effects</li>
+                    <li>Dynamic typing animation</li>
+                    <li>Fullscreen UI simulation</li>
+                </ul>
+                <p><b>Class Names:</b> <code>text-center, p-4</code></p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- JS Libraries -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+<script>
+    AOS.init({
+        duration: 900,
+        offset: 100
+    });
+</script>
+
+</body>
+</html>
